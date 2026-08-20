@@ -7,4 +7,4 @@ create table Department (
     HOD VARCHAR(20)
 );
 
-describe Department 
+describe Department;
